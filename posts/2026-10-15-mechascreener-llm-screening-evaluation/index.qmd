@@ -1,0 +1,42 @@
+---
+title: 'MechaScreener: zero-shot LLM screening tested on ten Cochrane reviews'
+description: A language-model screener scored references from PICO criteria without training data. Across ten Cochrane libraries with over 58,000 references it missed no relevant article and excluded about 60% of irrelevant records.
+date: '2026-10-15'
+author: R. Heller
+categories:
+- Development
+- Evidence & consensus
+- revstudR
+source-url: https://doi.org/10.1017/rsm.2026.10124
+source: Research Synthesis Methods
+related:
+- title: Measuring text length before screening records · revstudR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/revstudr-rs-data.html
+- title: Meta-Analysis (topic)
+  url: https://cttir.github.io/tutorials/tutorials/meta-analysis/index.html
+- title: revstudR (package)
+  url: https://cttir.github.io/revstudR/
+---
+
+::: {.development-source}
+**Source:** Forbes et al. (2026). *MechaScreener: Large language model-based automated screening for systematic reviews and research*. *Research Synthesis Methods*. <https://doi.org/10.1017/rsm.2026.10124>  
+Published 2026-10-15
+:::
+
+## What is new
+
+Researchers at Bond University built MechaScreener, a zero-shot screening tool in which a large language model applies user-supplied PICO elements or eligibility criteria and gives each reference an ordinal relevance score from 1 to 5, with no training data or manual pre-screening. Prompts were tuned on five reference libraries and then tested independently on 10 Cochrane review libraries with more than 58,000 references. The tool missed no relevant article in any of the 10 reviews and excluded roughly 60% of irrelevant records overall. Specificity ranged from low in broad public-health topics to high in precise pharmacological questions. The authors position it as a conservative first-pass filter that reduces manual screening workload.
+
+## Relation to the CTTIR suite
+
+An independent evaluation on Cochrane libraries, with the trade-off between recall and specificity stated openly, sets a reference point for how LLM-assisted screening in review-management tooling should be tested and reported. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Measuring text length before screening records · revstudR](https://cttir.github.io/tutorials/tutorials/research-tools/revstudr-rs-data.html)
+- [Meta-Analysis (topic)](https://cttir.github.io/tutorials/tutorials/meta-analysis/index.html)
+- [revstudR](https://cttir.github.io/revstudR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

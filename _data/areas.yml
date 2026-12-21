@@ -1,0 +1,142 @@
+# Registry of the thematic areas and post types of #news.
+#
+# scripts/build_topics.py turns this file into the topic pages in topics/
+# and the tab strips in _partials/. scripts/check_posts.py validates every
+# post against it: each post names exactly one type and at least one area
+# in `categories`; package names in `categories` must be listed here.
+#
+# Colours follow the CTTIR v5 topic families (Okabe-Ito).
+
+types:
+  - id: development
+    label: Development
+    page: developments.qmd
+    title: Latest developments
+    description: >-
+      New methods, papers, packages and graphics from the research community,
+      each linked to the CTTIR tutorials, books and packages it relates to.
+  - id: cttir
+    label: CTTIR news
+    page: cttir-news.qmd
+    title: CTTIR news
+    description: >-
+      Releases, books, courses and events from the CTTIR suite itself.
+  - id: note
+    label: Note
+    page: notes.qmd
+    title: Notes
+    description: Longer blog entries on methods, design decisions and lessons learned.
+
+# Optional sub-labels for CTTIR news posts.
+kinds: [Release, Teaching, Event]
+
+areas:
+  - id: spatial
+    label: Spatial biology
+    title: Spatial biology & microscopy
+    colour: "#009E73"
+    description: >-
+      Multiplexed tissue imaging, segmentation, cell phenotyping, gating and
+      spatial statistics.
+    packages:
+      phenoloom: https://github.com/CTTIR/phenoloom#readme
+      phenoscapR: https://cttir.github.io/phenoscapR/
+      segmantR: https://cttir.github.io/segmantR/
+      cellspecR: https://github.com/CTTIR/cellspecR
+      gatekeepR: https://github.com/CTTIR/gatekeepR
+      cellreportR: https://cttir.github.io/cellreportR/
+      bloodspottR: https://github.com/CTTIR/bloodspottR
+      mssrscopR: https://cttir.github.io/mssrscopR/
+      qupflowR: https://github.com/CTTIR/qupflowR
+  - id: spectral
+    label: Spectral imaging
+    title: Spectral imaging
+    colour: "#0072B2"
+    description: >-
+      Hyperspectral cameras, calibration, annotation, video and models for
+      tissue spectra.
+    packages:
+      hyperloom: https://cttir.github.io/hyperloom/
+      cuvis.r: https://cttir.github.io/cuvis.r/
+      tivis.r: https://cttir.github.io/tivis.r/
+      hyperspectR: https://cttir.github.io/hyperspectR/
+      hyperannotatR: https://cttir.github.io/hyperannotatR/
+      hyperspectaculR: https://cttir.github.io/hyperspectaculR/
+      hypervideoR: https://cttir.github.io/hypervideoR/
+      hypermodR: https://cttir.github.io/hypermodR/
+      libscanR: https://cttir.github.io/libscanR/
+  - id: imaging
+    label: Medical imaging
+    title: Medical imaging
+    colour: "#D55E00"
+    description: >-
+      CT, MRI, radiographs and ultrasound in trauma: brain, spinal cord,
+      thorax, fractures and vessels.
+    packages:
+      scimagR: https://cttir.github.io/scimagR/
+      tbimagR: https://cttir.github.io/tbimagR/
+      thoraximagR: https://cttir.github.io/thoraximagR/
+      fracimagR: https://cttir.github.io/fracimagR/
+      vascimagR: https://cttir.github.io/vascimagR/
+      sonographR: https://cttir.github.io/sonographR/
+  - id: motion
+    label: Gait & pressure
+    title: Gait & pressure
+    colour: "#E69F00"
+    description: >-
+      Clinical gait analysis, motion capture and pressure measurement.
+    packages:
+      gaitR: https://cttir.github.io/gaitR/
+      pressR: https://cttir.github.io/pressR/
+  - id: omics
+    label: Molecular & clinical
+    title: Molecular & clinical data
+    colour: "#CC79A7"
+    description: >-
+      Sequencing, qPCR, molecular pathology and clinical laboratory data.
+    packages:
+      bambamR: https://cttir.github.io/bambamR/
+      qviewparsR: https://cttir.github.io/qviewparsR/
+      molpathR: https://cttir.github.io/molpathR/
+      lstparsR: https://clinical-pharmacy-saarland-university.github.io/lstparsR/
+  - id: methods
+    label: Statistics
+    title: Statistics & inference
+    colour: "#56B4E9"
+    description: >-
+      Choosing, calculating, reporting and visualising statistical inference.
+    packages:
+      inferguidR: https://github.com/CTTIR/inferguidR#readme
+      infercalcR: https://cttir.github.io/infercalcR/
+      infereportR: https://cttir.github.io/infereportR/
+      songR: https://cttir.github.io/songR/
+      sorenR: https://github.com/CTTIR/sorenR#readme
+  - id: evidence
+    label: Evidence & consensus
+    title: Evidence, scientometrics & consensus
+    colour: "#F0E442"
+    description: >-
+      Literature mapping, systematic reviews, reference management and
+      structured consensus.
+    packages:
+      scimapR: https://cttir.github.io/scimapR/
+      revstudR: https://cttir.github.io/revstudR/
+      delphyR: https://github.com/CTTIR/delphyR#readme
+      brainwritR: https://github.com/CTTIR/brainwritR
+      argus-one: https://github.com/CTTIR/argus-one
+      attaclone-dedup: https://github.com/CTTIR/attaclone-dedup
+      metadata-mender: https://github.com/CTTIR/metadata-mender
+  - id: platform
+    label: Infrastructure
+    title: Research infrastructure
+    colour: "#000000"
+    description: >-
+      The suite core, data platforms, branding, reproducible sites and app
+      launchers.
+    packages:
+      cttiR: https://github.com/CTTIR/cttiR#readme
+      harbouR: https://cttir.github.io/harbouR/
+      hexmakR: https://cttir.github.io/hexmakR/
+      reflowR: https://cttir.github.io/reflowR/
+      themakR: https://cttir.github.io/themakR/
+      shinylaunchR: https://github.com/CTTIR/shinylaunchR

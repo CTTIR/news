@@ -1,0 +1,49 @@
+---
+title: A systematic review maps AI in medical spectral imaging
+description: A review of 174 clinical studies finds classical machine learning and CNNs dominate medical spectral imaging, and warns that pixel-wise data splits inflate performance. Patient-wise validation is the recommended default.
+date: '2026-12-09'
+author: R. Heller
+categories:
+- Development
+- Spectral imaging
+- hyperloom
+- hypermodR
+source-url: https://doi.org/10.1117/1.JBO.31.12.120901
+source: Journal of Biomedical Optics
+related:
+- title: Plan grouped resampling · hypermodR
+  url: https://cttir.github.io/tutorials/tutorials/spectral-imaging/hypermodr-hm-split.html
+- title: Keeping groups together in cross-validation
+  url: https://cttir.github.io/tutorials/tutorials/machine-learning/grouped-cross-validation.html
+- title: Hyperspectral Imaging in R (book)
+  url: https://cttir.github.io/hyperspectral-imaging-in-r/
+- title: hyperloom (package)
+  url: https://cttir.github.io/hyperloom/
+- title: hypermodR (package)
+  url: https://cttir.github.io/hypermodR/
+---
+
+::: {.development-source}
+**Source:** Willems et al. (2026). *Systematic review: the role of artificial intelligence in medical spectral imaging*. *Journal of Biomedical Optics*. <https://doi.org/10.1117/1.JBO.31.12.120901>  
+Published 2026-12-09
+:::
+
+## What is new
+
+This systematic review maps how artificial intelligence is used to analyse medical hyperspectral and multispectral imaging data in clinical studies, covering 174 papers organised around hardware and data, AI methodology, and validation and clinical adoption. Most studies rely on classical machine learning or convolutional neural networks, while vision transformers and generative approaches remain rare. Clinical uses include skin lesions, wound and burn assessment, ophthalmology, surgical guidance (for example tissue oxygenation in brain surgery) and pathology. The authors stress that pixel-wise data splitting can leak patient information and inflate performance, recommend patient-wise splits with an independent test set, and call for standardised datasets and multicentre studies.
+
+## Relation to the CTTIR suite
+
+The review's emphasis on heterogeneous camera systems, standardised data and patient-wise validation speaks directly to the data-handling, preprocessing and modelling steps that hyperspectral tissue-analysis tooling has to get right. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Plan grouped resampling · hypermodR](https://cttir.github.io/tutorials/tutorials/spectral-imaging/hypermodr-hm-split.html)
+- [Keeping groups together in cross-validation](https://cttir.github.io/tutorials/tutorials/machine-learning/grouped-cross-validation.html)
+- [Hyperspectral Imaging in R (book)](https://cttir.github.io/hyperspectral-imaging-in-r/)
+- [hyperloom](https://cttir.github.io/hyperloom/) — package documentation
+- [hypermodR](https://cttir.github.io/hypermodR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

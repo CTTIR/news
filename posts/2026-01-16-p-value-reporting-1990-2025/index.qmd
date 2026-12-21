@@ -1,0 +1,49 @@
+---
+title: Thirty-five years of P-values in biomedical papers (preprint)
+description: Text mining of 22 million PubMed abstracts and 6 million full texts shows P-values became more common from 1990 to 2025, still cluster around .05 and .001, and exact reporting has plateaued since 2015. Not yet peer-reviewed.
+date: '2026-01-16'
+author: R. Heller
+categories:
+- Development
+- Statistics
+- infercalcR
+- infereportR
+source-url: https://doi.org/10.64898/2026.01.14.26344149
+source: medRxiv preprint
+related:
+- title: Statistical Computing (topic)
+  url: https://cttir.github.io/tutorials/tutorials/statistical-computing/index.html
+- title: Inferential Statistics (topic)
+  url: https://cttir.github.io/tutorials/tutorials/inference/index.html
+- title: Methods in R (book)
+  url: https://cttir.github.io/methods-in-r/
+- title: infercalcR (package)
+  url: https://cttir.github.io/infercalcR/
+- title: infereportR (package)
+  url: https://cttir.github.io/infereportR/
+---
+
+::: {.development-source}
+**Source:** Choi et al. (2026). *Evolution of Reporting P-values Across the Biomedical Literature, 1990-2025: an Updated Meta-Research Study*. *medRxiv* (preprint). <https://doi.org/10.64898/2026.01.14.26344149>  
+Published 2026-01-16 · Preprint, not yet peer-reviewed.
+:::
+
+## What is new
+
+This meta-research preprint extracted reported P-values with a validated regular-expression algorithm from more than 22 million PubMed abstracts and over 6 million PubMed Central full texts published between 1990 and 2025. The share of articles reporting P-values rose substantially over the period, as did the number of P-values per full-text article. P-values remain clustered around .05 and .001, almost all papers that report P-values include at least one below .05, and the share reporting exact P-values has plateaued since 2015. The authors conclude that P-values are deeply entrenched despite decades of debate about their misuse.
+
+## Relation to the CTTIR suite
+
+Large-scale text mining of how inferential results are reported is the backdrop for tools that compute, check and guide the reporting of test statistics, P-values and confidence intervals. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Statistical Computing (topic)](https://cttir.github.io/tutorials/tutorials/statistical-computing/index.html)
+- [Inferential Statistics (topic)](https://cttir.github.io/tutorials/tutorials/inference/index.html)
+- [Methods in R (book)](https://cttir.github.io/methods-in-r/)
+- [infercalcR](https://cttir.github.io/infercalcR/) — package documentation
+- [infereportR](https://cttir.github.io/infereportR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

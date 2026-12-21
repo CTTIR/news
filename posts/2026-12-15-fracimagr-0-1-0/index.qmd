@@ -1,0 +1,26 @@
+---
+title: 'fracimagR 0.1.0: First release: fracture classification and radiograph geometry'
+description: 'fracimagR 0.1.0 is the first release of the fracture imaging package: AO/OTA code grammar, spine, pelvis and limb classifications, healing scores and landmark-based radiograph measurements.'
+date: '2026-12-15'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Medical imaging
+- fracimagR
+---
+
+::: {.release-meta}
+**Package:** [fracimagR](https://cttir.github.io/fracimagR/) · **Version:** 0.1.0 · **Source:** [NEWS.md](https://github.com/CTTIR/fracimagR/blob/0713d0a4f5f4de84b106e0a8723969eb46568d8d/NEWS.md)
+:::
+
+## Highlights
+
+- ao_parse(), ao_validate() and ao_describe() read AO/OTA 2018 codes, the older hyphenated form and the paediatric form.
+- Classifications for spine, pelvis, acetabulum and limbs, healing scores (RUST, mRUST) and grade agreement.
+- Radiograph geometry such as radial inclination, volar tilt, Böhler and Gissane angles, with landmark templates and readers for CSV and 3D Slicer.
+
+## Learn more
+
+- [Summarise detection performance across boxes](https://cttir.github.io/tutorials/tutorials/dicom-imaging/fracimagr-detection-metrics.html)
+- [fracimagR documentation](https://cttir.github.io/fracimagR/)

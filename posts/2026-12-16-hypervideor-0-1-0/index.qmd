@@ -1,0 +1,26 @@
+---
+title: 'hypervideoR 0.1.0: First release: hyperspectral video over time'
+description: 'hypervideoR 0.1.0 is the first release of the suite package for hyperspectral video: time windows, mask tracking, baseline response maps and quality records for every analysed slot.'
+date: '2026-12-16'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Spectral imaging
+- hypervideoR
+---
+
+::: {.release-meta}
+**Package:** [hypervideoR](https://cttir.github.io/hypervideoR/) · **Version:** 0.1.0 · **Source:** [NEWS.md](https://github.com/CTTIR/hypervideoR/blob/6696a07ad238ecb46cc05c43af8b7005c439678e/NEWS.md)
+:::
+
+## Highlights
+
+- hv_time_runs() plans contiguous windows while preserving physical slots, clock discontinuities and frame warnings.
+- Seed masks can be followed with checked translation proposals; fixed-grid baseline response maps report duration, coverage, signed area, mean change and peak timing.
+- hv_calibration_audit() inspects acquisition-bound references, and quality reports audit support per requested slot.
+
+## Learn more
+
+- [Spectral Imaging tutorials](https://cttir.github.io/tutorials/tutorials/spectral-imaging/index.html)
+- [hypervideoR documentation](https://cttir.github.io/hypervideoR/)

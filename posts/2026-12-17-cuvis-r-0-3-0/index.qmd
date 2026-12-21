@@ -1,0 +1,26 @@
+---
+title: 'cuvis.r 0.3.0: Standalone snapshots, quality flags and calibration audits'
+description: cuvis.r 0.3.0 opens standalone measurements, decodes measurement and pixel quality flags, audits calibration references and reads selected rows, columns and bands without building a full array.
+date: '2026-12-17'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Spectral imaging
+- cuvis.r
+---
+
+::: {.release-meta}
+**Package:** [cuvis.r](https://cttir.github.io/cuvis.r/) · **Version:** 0.3.0 · **Source:** [NEWS.md](https://github.com/CTTIR/cuvis.r/blob/d9d8c9f0ce7c1abf30d9e465d58ae056e058a94f/NEWS.md)
+:::
+
+## Highlights
+
+- cuvis_snapshot() and cuvis_read_snapshot() open and reconstruct standalone measurements; cuvis_can_process() lists the available processing modes.
+- cuvis_decode_flags() and cuvis_quality() decode measurement and image flags with three-state support; cuvis_calibration_audit() compares recorded references and capture settings.
+- Selected rows, columns and bands can be read without creating a full R array, and zero-band ENVI and TIFF exports are fixed.
+
+## Learn more
+
+- [Spectral Imaging tutorials](https://cttir.github.io/tutorials/tutorials/spectral-imaging/index.html)
+- [cuvis.r documentation](https://cttir.github.io/cuvis.r/)

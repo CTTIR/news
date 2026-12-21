@@ -1,0 +1,42 @@
+---
+title: 21 IMU gait-event algorithms benchmarked in everyday walking
+description: An open-data benchmark compared 21 published gait-event algorithms against pressure insoles on level ground, stairs, ramps and curbs. Initial contact was detected well; no algorithm found foot-off reliably within clinical tolerance.
+date: '2026-11-19'
+author: R. Heller
+categories:
+- Development
+- Gait & pressure
+- gaitR
+source-url: https://doi.org/10.1016/j.gaitpost.2026.110697
+source: Gait & Posture
+related:
+- title: Detect gait events from kinematics · gaitR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/gaitr-gait-detect-events.html
+- title: Gait Analysis in R (book)
+  url: https://cttir.github.io/gait-analysis-in-r/
+- title: gaitR (package)
+  url: https://cttir.github.io/gaitR/
+---
+
+::: {.development-source}
+**Source:** Emmerzaal & Dixon (2026). *Evaluation of IMU-based gait event detection algorithms across common urban walking environments*. *Gait & Posture*. <https://doi.org/10.1016/j.gaitpost.2026.110697>  
+Published 2026-11-19 · subscription access
+:::
+
+## What is new
+
+Small errors in detecting gait events can distort biomechanical outcomes, so the authors benchmarked 21 open-access event-detection algorithms using shank, lower-back and foot-mounted inertial sensors against pressure-insole ground truth. They used the NEWBEE dataset, in which 20 unimpaired participants walked through a suburban environment covering level ground, stairs, ramps and curbs. KielMAT was the most accurate for initial contact, while the Greene & McGrath algorithm had the most precise initial-contact timing. Neither detected foot-off reliably within clinical tolerance, and accuracy dropped on stairs.
+
+## Relation to the CTTIR suite
+
+An open-data benchmark of many published algorithms is a template for how gait-event detection and other analysis steps should be validated before they are used in clinical gait pipelines. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Detect gait events from kinematics · gaitR](https://cttir.github.io/tutorials/tutorials/research-tools/gaitr-gait-detect-events.html)
+- [Gait Analysis in R (book)](https://cttir.github.io/gait-analysis-in-r/)
+- [gaitR](https://cttir.github.io/gaitR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

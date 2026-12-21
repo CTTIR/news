@@ -1,0 +1,28 @@
+---
+title: 'tbimagR 0.4.0: Safer NIfTI and DICOM handling, exact lesion meshes and 3D views'
+description: tbimagR 0.4.0 normalises NIfTI units to millimetres, enforces matching physical grids, reports incomplete DICOM batches and adds exact lesion meshes, static 3D plots and an optional offline viewer.
+date: '2026-12-17'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Medical imaging
+- tbimagR
+---
+
+::: {.release-meta}
+**Package:** [tbimagR](https://cttir.github.io/tbimagR/) · **Version:** 0.4.0 · **Source:** [NEWS.md](https://github.com/CTTIR/tbimagR/blob/01563d76799bfd3f141ee65eb8fd62d0ab6da499/NEWS.md)
+:::
+
+## Highlights
+
+- NIfTI units are normalised to millimetres; paired operations require matching physical grids, and external tools receive current data.
+- DICOM reading follows supported sequence encodings and reports incomplete batches; BIDS derivative exports detect identifier collisions and protect existing outputs.
+- Reader-agreement reports give evaluable denominators and respect nominal classes.
+- New exact lesion meshes, static 3D plots and an optional offline linked viewer accompany orthogonal views, annotated midline measurements and ABC/2 calipers.
+
+## Learn more
+
+- [Checking agreement between paired image labels](https://cttir.github.io/tutorials/tutorials/dicom-imaging/tbimagr-reader-agreement.html)
+- [Quantitative Imaging in R (book)](https://cttir.github.io/quantitative-imaging-in-r/)
+- [tbimagR documentation](https://cttir.github.io/tbimagR/)

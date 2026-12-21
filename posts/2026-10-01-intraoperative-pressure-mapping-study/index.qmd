@@ -1,0 +1,45 @@
+---
+title: 'Real-time pressure mapping in surgery: a cautionary comparative study'
+description: A non-randomised study of 250 surgical patients found more pressure injuries in the group with intraoperative pressure mapping. Pressure data existed for one group only, which limits what the comparison can show.
+date: '2026-10-01'
+author: R. Heller
+categories:
+- Development
+- Gait & pressure
+- pressR
+source-url: https://doi.org/10.1111/ijn.70185
+source: International Journal of Nursing Practice
+related:
+- title: Calculate peak pressure per frame · pressR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/pressr-pr-calc-peak-pressure.html
+- title: Pressure-time integral per sensor · pressR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/pressr-pr-calc-pti.html
+- title: Pressure Analysis in R (book)
+  url: https://cttir.github.io/pressure-analysis-in-r/
+- title: pressR (package)
+  url: https://cttir.github.io/pressR/
+---
+
+::: {.development-source}
+**Source:** Yan et al. (2026). *Evaluating Real-Time Pressure-Sensing Monitoring Added to Standard Intraoperative Pressure Injury Prevention in High-Risk Surgical Patients: A Prospective Non-Randomised Comparative Study*. *International Journal of Nursing Practice*. <https://doi.org/10.1111/ijn.70185>  
+Published October 2026 · subscription access
+:::
+
+## What is new
+
+This prospective study of 250 adults undergoing prolonged cardiac, hepatobiliary, neurosurgical or orthopaedic surgery asked whether adding real-time intraoperative pressure-mapping to standard prevention changes perioperative pressure injury rates. Allocation depended on device availability and theatre scheduling, not randomisation. Pressure injuries were more frequent in the monitored group, although severity and location were similar, and some secondary outcomes such as length of stay favoured monitoring. Interface-pressure data existed only for the monitored group and were reported descriptively, and the authors urge caution because of the non-randomised design and baseline imbalances.
+
+## Relation to the CTTIR suite
+
+The study shows that collecting interface-pressure maps is not the same as using them well: without comparable data and analysis in both groups, the clinical value of pressure measurement stays unclear, and this is the analysis gap that pressure-data tooling targets. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Calculate peak pressure per frame · pressR](https://cttir.github.io/tutorials/tutorials/research-tools/pressr-pr-calc-peak-pressure.html)
+- [Pressure-time integral per sensor · pressR](https://cttir.github.io/tutorials/tutorials/research-tools/pressr-pr-calc-pti.html)
+- [Pressure Analysis in R (book)](https://cttir.github.io/pressure-analysis-in-r/)
+- [pressR](https://cttir.github.io/pressR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

@@ -1,0 +1,124 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+    - "topics/*.qmd"
+    - "posts/*/index.qmd"
+  pre-render:
+    # Validates every post against _data/areas.yml and checks that the
+    # generated topic pages and tab strips are up to date.
+    - scripts/check_posts.py
+  post-render:
+    # Writes docs/news.json: every post, newest first, with tags and a short
+    # summary. The CTTIR website reads it for its News page.
+    - scripts/build_index.py
+  resources:
+    - "images/**"
+    - "CNAME"
+
+execute:
+  freeze: auto
+
+website:
+  title: "#news"
+  favicon: images/cttir-mark.svg
+  description: "Latest developments around the CTTIR research software suite, linked to its tutorials, books and packages"
+  site-url: "https://cttir.github.io/news/"
+  search: true
+  open-graph: true
+  navbar:
+    title: "#news"
+    left:
+      - href: index.qmd
+        text: "Latest"
+      - href: developments.qmd
+        text: "Developments"
+      - text: "Topics"
+        menu:
+          - href: topics/spatial.qmd
+            text: "Spatial biology & microscopy"
+          - href: topics/spectral.qmd
+            text: "Spectral imaging"
+          - href: topics/imaging.qmd
+            text: "Medical imaging"
+          - href: topics/motion.qmd
+            text: "Gait & pressure"
+          - href: topics/omics.qmd
+            text: "Molecular & clinical data"
+          - href: topics/methods.qmd
+            text: "Statistics & inference"
+          - href: topics/evidence.qmd
+            text: "Evidence, scientometrics & consensus"
+          - href: topics/platform.qmd
+            text: "Research infrastructure"
+      - href: cttir-news.qmd
+        text: "CTTIR news"
+      - href: notes.qmd
+        text: "Notes"
+      - href: archive.qmd
+        text: "Archive"
+      - href: about.qmd
+        text: "About"
+    right:
+      - href: impressum.qmd
+        text: "Impressum"
+      - icon: rss
+        href: archive.xml
+        aria-label: "RSS feed"
+      - icon: github
+        href: https://github.com/CTTIR/news
+        aria-label: "Source on GitHub"
+  page-footer:
+    left: "#news · Text CC BY 4.0 · Code MIT"
+    center:
+      - text: "CTTIR"
+        href: https://cttir.github.io/website/
+      - text: "#tutorials"
+        href: https://cttir.github.io/tutorials/
+      - text: "About"
+        href: about.qmd
+      - text: "Impressum"
+        href: impressum.qmd
+      - text: "Kontakt"
+        href: "mailto:cttir.dev@outlook.com"
+    right: "Built with [Quarto](https://quarto.org)"
+
+language:
+  title-block-published: "Published"
+  title-block-modified: "Last updated"
+
+format:
+  html:
+    date-format: "YYYY-MM-DD"
+    theme:
+      dark:  [darkly, assets/dark.scss]
+      light: [flatly, assets/light.scss]
+    toc: true
+    toc-depth: 2
+    toc-location: right
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    include-in-header:
+      - _partials/colour-mode.html
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+          <script defer data-domain="cttir.github.io/news" src="https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js"></script>
+          <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+    include-after-body:
+      - text: |
+          <script>
+          // Mark the tab of the current page in the tab strips.
+          (function(){
+            var here = location.pathname.replace(/index\.html$/, "");
+            document.querySelectorAll(".news-tabs a").forEach(function(a){
+              var path = new URL(a.href).pathname.replace(/index\.html$/, "");
+              if (path === here) { a.classList.add("active"); a.setAttribute("aria-current", "page"); }
+            });
+          })();
+          </script>
+
+editor: source

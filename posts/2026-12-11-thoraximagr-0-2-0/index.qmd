@@ -1,0 +1,26 @@
+---
+title: 'thoraximagR 0.2.0: 3D injury views and lung density summaries'
+description: thoraximagR 0.2.0 adds 3D surfaces of injury labels, interactive and offline viewers, projections and lung density summaries, with wrappers for TotalSegmentator and lungmask.
+date: '2026-12-11'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Medical imaging
+- thoraximagR
+---
+
+::: {.release-meta}
+**Package:** [thoraximagR](https://cttir.github.io/thoraximagR/) · **Version:** 0.2.0 · **Source:** [NEWS.md](https://github.com/CTTIR/thoraximagR/blob/470e69687b41219e38bf8f3667f395c7a9e66991/NEWS.md)
+:::
+
+## Highlights
+
+- injury_mesh() turns label maps into surfaces in world coordinates; plot_injury_3d(), view_3d() and view_thorax() show them.
+- Projections (MIP, MinIP, mean), aeration maps, HU histograms and rib charts.
+- lung_density() reports measured and missing lung volume and HU summaries; wrappers for TotalSegmentator and lungmask record run receipts.
+
+## Learn more
+
+- [What three projections retain from the same volume](https://cttir.github.io/tutorials/tutorials/dicom-imaging/thoraximagr-plot-projection.html)
+- [thoraximagR documentation](https://cttir.github.io/thoraximagR/)

@@ -44,3 +44,11 @@ GEMINI.md
 .github/instructions/
 .github/prompts/
 # --- end agent block ---
+
+/.quarto/
+**/*.quarto_ipynb
+
+# Rendered site (built in CI)
+docs/
+_freeze/
+/.quarto/

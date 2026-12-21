@@ -1,0 +1,150 @@
+/*-- scss:rules --*/
+
+/* #news additions: tab strips, listings and post blocks. Colours come from
+   the palette custom properties; topic colours are the CTTIR v5 families. */
+
+:root {
+  --area-spatial: #009E73;
+  --area-spectral: #0072B2;
+  --area-imaging: #D55E00;
+  --area-motion: #E69F00;
+  --area-omics: #CC79A7;
+  --area-methods: #56B4E9;
+  --area-evidence: #F0E442;
+  --area-platform: var(--fg);
+}
+
+/* Listing pages use the full width but keep a readable measure. */
+.page-layout-full #quarto-document-content,
+.page-layout-full main.content {
+  max-width: 72rem;
+}
+
+.news-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  margin: 0 0 .75rem;
+  padding: 0 0 .5rem;
+  border-bottom: 1px solid var(--rule);
+}
+.news-tabs p { display: contents; margin: 0; }
+.news-tabs a.news-tab {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.2rem;
+  padding: .25rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--fg);
+  background: var(--surface);
+  font-size: .9rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.news-tabs a.news-tab:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.news-tabs a.news-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+.news-tabs-areas { margin-bottom: 1.75rem; }
+.news-tabs-areas a.news-tab { font-size: .84rem; padding-left: .55rem; }
+.news-tabs-areas a.news-tab::before {
+  content: "";
+  width: .6rem;
+  height: .6rem;
+  border-radius: 50%;
+  margin-right: .45rem;
+  background: var(--dot, var(--fg-alt));
+  box-shadow: 0 0 0 1px var(--rule);
+}
+@each $area in spatial, spectral, imaging, motion, omics, methods, evidence, platform {
+  .area-#{$area} { --dot: var(--area-#{$area}); }
+}
+.news-tabs-areas a.news-tab.active::before { box-shadow: 0 0 0 1px var(--bg); }
+
+.listing-intro {
+  color: var(--fg-alt);
+  max-width: 62ch;
+  margin: 0 0 1.5rem;
+}
+.area-intro {
+  border-left: 4px solid var(--dot, var(--accent));
+  padding-left: 1rem;
+}
+.area-intro p { margin-bottom: .5rem; }
+
+h2.section-head, .section-head h2 { margin-top: 2.2rem; }
+.more-link { font-size: .95rem; }
+
+/* Quarto listings, restyled to match the card grid of #tutorials. */
+.quarto-listing-container-grid .card,
+.list.grid .card {
+  background: var(--bg);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  transition: border-color 180ms, transform 180ms, box-shadow 180ms;
+}
+.quarto-listing-container-grid .card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.quarto-listing .card-title,
+.quarto-listing .listing-title { color: var(--accent); font-weight: 600; }
+.quarto-listing .card-text,
+.quarto-listing .listing-description { color: var(--fg-alt); }
+.quarto-listing .listing-date,
+.quarto-listing .card-attribution,
+.quarto-listing .listing-reading-time {
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  letter-spacing: .03em;
+  color: var(--fg-alt);
+}
+.quarto-post { border-bottom: 1px solid var(--rule); padding: 1.1rem 0; }
+.quarto-post .body h3.listing-title { margin-top: 0; }
+.listing-categories .listing-category,
+.quarto-category {
+  border: 1px solid var(--rule) !important;
+  border-radius: .3rem;
+  color: var(--fg-alt) !important;
+  background: transparent !important;
+  font-size: .72rem;
+  text-transform: none;
+  opacity: 1;
+}
+.quarto-listing-filter input,
+#listing-posts-search, .quarto-listing-filter .form-control {
+  background: var(--surface);
+  color: var(--fg);
+  border-color: var(--rule);
+}
+.quarto-listing table { font-size: .93rem; }
+
+/* Post blocks. */
+.development-source,
+.release-meta {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: .8rem 1rem;
+  margin: 1.2rem 0 1.6rem;
+  font-size: .93rem;
+}
+.development-source p, .release-meta p { margin: 0; }
+.post-note {
+  font-size: .85rem;
+  color: var(--fg-alt);
+  border-top: 1px solid var(--rule);
+  margin-top: 2.2rem;
+  padding-top: .8rem;
+}
+@media (max-width: 600px) {
+  .news-tabs { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+}

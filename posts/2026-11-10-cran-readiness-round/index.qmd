@@ -1,0 +1,49 @@
+---
+title: 'CRAN readiness round: 26 suite packages on new versions'
+description: On 10 November 2026 a CRAN readiness round brought 26 packages of the suite to new versions on their main branches, with full and dependency-only checks passing.
+date: '2026-11-10'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Spatial biology
+- Spectral imaging
+- Gait & pressure
+- Molecular & clinical
+- Statistics
+- Evidence & consensus
+- Infrastructure
+---
+
+The round prepared the packages for CRAN submission: optional dependencies guarded, documentation completed, and full checks as well as checks with only the hard dependencies installed passing in continuous integration.
+
+| Area | Package | Version |
+|---|---|---|
+| Spatial biology | [bloodspottR](https://github.com/CTTIR/bloodspottR) | 0.2.0 |
+| Spatial biology | [cellreportR](https://cttir.github.io/cellreportR/) | 0.3.0 |
+| Spatial biology | [cellspecR](https://github.com/CTTIR/cellspecR) | 1.2.0 |
+| Spatial biology | [gatekeepR](https://github.com/CTTIR/gatekeepR) | 1.2.0 |
+| Spatial biology | [mssrscopR](https://cttir.github.io/mssrscopR/) | 0.3.0 |
+| Spatial biology | [phenoloom](https://github.com/CTTIR/phenoloom#readme) | 0.2.0 |
+| Spatial biology | [qupflowR](https://github.com/CTTIR/qupflowR) | 0.1.0 |
+| Spatial biology | [segmantR](https://cttir.github.io/segmantR/) | 0.3.0 |
+| Spectral imaging | [hyperannotatR](https://cttir.github.io/hyperannotatR/) | 0.4.0 |
+| Spectral imaging | [hypermodR](https://cttir.github.io/hypermodR/) | 0.1.0 |
+| Spectral imaging | [hyperspectaculR](https://cttir.github.io/hyperspectaculR/) | 0.3.0 |
+| Spectral imaging | [hyperspectR](https://cttir.github.io/hyperspectR/) | 0.3.0 |
+| Spectral imaging | [libscanR](https://cttir.github.io/libscanR/) | 0.2.0 |
+| Spectral imaging | [tivis.r](https://cttir.github.io/tivis.r/) | 0.2.0 |
+| Gait & pressure | [pressR](https://cttir.github.io/pressR/) | 0.3.0 |
+| Molecular & clinical | [bambamR](https://cttir.github.io/bambamR/) | 0.2.0 |
+| Molecular & clinical | [molpathR](https://cttir.github.io/molpathR/) | 0.2.0 |
+| Statistics | [infercalcR](https://cttir.github.io/infercalcR/) | 0.1.0 |
+| Statistics | [inferguidR](https://github.com/CTTIR/inferguidR#readme) | 0.1.0 |
+| Statistics | [songR](https://cttir.github.io/songR/) | 1.0.0 |
+| Evidence & consensus | [scimapR](https://cttir.github.io/scimapR/) | 0.5.0 |
+| Infrastructure | [cttiR](https://github.com/CTTIR/cttiR#readme) | 0.2.0 |
+| Infrastructure | [harbouR](https://cttir.github.io/harbouR/) | 1.0.0 |
+| Infrastructure | [hexmakR](https://cttir.github.io/hexmakR/) | 0.5.0 |
+| Infrastructure | [reflowR](https://cttir.github.io/reflowR/) | 0.3.0 |
+| Infrastructure | [themakR](https://cttir.github.io/themakR/) | 0.2.0 |
+
+Each package lists its changes in its NEWS file on GitHub.

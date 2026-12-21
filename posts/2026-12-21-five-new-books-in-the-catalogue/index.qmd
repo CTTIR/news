@@ -1,0 +1,27 @@
+---
+title: "Five books on imaging, gait and pressure join the CTTIR catalogue"
+description: "Quantitative Imaging, Spatial Image Analysis, Hyperspectral Imaging, Gait Analysis and Pressure Analysis in R are now listed in the CTTIR book catalogue, each built on the matching suite packages."
+date: "2026-12-21"
+author: R. Heller
+categories:
+  - CTTIR news
+  - Teaching
+  - Medical imaging
+  - Spatial biology
+  - Spectral imaging
+  - Gait & pressure
+---
+
+The [CTTIR book catalogue](https://cttir.github.io/website/books/) now lists five
+books that follow the suite packages from raw recordings to reported results.
+
+| Book | Starting point | Packages |
+|---|---|---|
+| [Quantitative Imaging in R](https://cttir.github.io/quantitative-imaging-in-r/) | Read the geometry of a DICOM series and calculate volume, overlap and registration error in physical units. | [tbimagR](https://cttir.github.io/tbimagR/), [thoraximagR](https://cttir.github.io/thoraximagR/), [scimagR](https://cttir.github.io/scimagR/) |
+| [Spatial Image Analysis in R](https://cttir.github.io/spatial-image-analysis-in-r/) | Track objects across image tiles and see how segmentation and neighbourhood definitions change a comparison. | [phenoloom](https://github.com/CTTIR/phenoloom#readme) |
+| [Hyperspectral Imaging in R](https://cttir.github.io/hyperspectral-imaging-in-r/) | Calibrate a spectrum and assess predictions in an independent acquisition series. | [hyperloom](https://cttir.github.io/hyperloom/) |
+| [Gait Analysis in R](https://cttir.github.io/gait-analysis-in-r/) | Align two recordings of a walk, identify initial contact and separate step from stride duration. | [gaitR](https://cttir.github.io/gaitR/) |
+| [Pressure Analysis in R](https://cttir.github.io/pressure-analysis-in-r/) | Calculate force from local pressure and sensor area, and follow the centre of pressure. | [pressR](https://cttir.github.io/pressR/) |
+
+Worked examples for the same packages are collected in
+[#tutorials](https://cttir.github.io/tutorials/).

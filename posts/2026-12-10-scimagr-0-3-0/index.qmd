@@ -1,0 +1,26 @@
+---
+title: 'scimagR 0.3.0: Rebuilt MRI figures and physical-coordinate surfaces'
+description: scimagR 0.3.0 rebuilds its MRI figures with ggplot2 and the CTTIR visual conventions and adds optional surface reconstruction of spinal cord and lesion in physical coordinates.
+date: '2026-12-10'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Medical imaging
+- scimagR
+---
+
+::: {.release-meta}
+**Package:** [scimagR](https://cttir.github.io/scimagR/) · **Version:** 0.3.0 · **Source:** [NEWS.md](https://github.com/CTTIR/scimagR/blob/6dedda0bfc3c049793dca8ff416e1cf11a9468b8/NEWS.md)
+:::
+
+## Highlights
+
+- Static figures and interactive canvases fit below the navigation on short screens; the 3D toolbar stays visible.
+- MRI annotation montage and surface reconstruction rebuilt with ggplot2 and themakR conventions, with a guide containing the complete rendering code.
+- Optional physical-coordinate surface reconstruction and interactive cord and lesion exploration.
+
+## Learn more
+
+- [DICOM Imaging tutorials](https://cttir.github.io/tutorials/tutorials/dicom-imaging/index.html)
+- [scimagR documentation](https://cttir.github.io/scimagR/)

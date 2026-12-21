@@ -1,0 +1,25 @@
+---
+title: 'revstudR 0.1.0: reviewStudioR is now revstudR'
+description: The R client for Review Studio was renamed from reviewStudioR to revstudR, in line with the CTTIR naming convention. Functions, API and service contract are unchanged.
+date: '2026-12-17'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Evidence & consensus
+- revstudR
+---
+
+::: {.release-meta}
+**Package:** [revstudR](https://cttir.github.io/revstudR/) · **Version:** 0.1.0 · **Source:** [NEWS.md](https://github.com/CTTIR/revstudR/blob/30209ee8e8dfec1cf535ed5da2b4b039a311e485/NEWS.md)
+:::
+
+## Highlights
+
+- Replace library(reviewStudioR) and reviewStudioR:: with library(revstudR) and revstudR::.
+- The source archive no longer carries website-only assets, and the PDF manual keeps complete API signatures.
+
+## Learn more
+
+- [Measuring text length before screening records](https://cttir.github.io/tutorials/tutorials/research-tools/revstudr-rs-data.html)
+- [revstudR documentation](https://cttir.github.io/revstudR/)

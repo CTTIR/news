@@ -1,0 +1,65 @@
+---
+title: "#news"
+description: "Latest developments around the CTTIR research software suite, linked to its tutorials, books and packages"
+toc: false
+title-block-style: none
+page-layout: full
+listing:
+  - id: developments
+    contents: "posts/*/index.qmd"
+    include:
+      categories: "Development"
+    sort: "date desc"
+    type: grid
+    max-items: 6
+    grid-columns: 3
+    categories: false
+    date-format: "D MMMM YYYY"
+    fields: [date, title, description, categories]
+  - id: cttir
+    contents: "posts/*/index.qmd"
+    include:
+      categories: "CTTIR news"
+    sort: "date desc"
+    type: default
+    max-items: 5
+    categories: false
+    date-format: "D MMMM YYYY"
+    fields: [date, title, description, categories]
+---
+
+::: {.hero}
+
+```{=html}
+<a href="https://cttir.github.io/website/" class="cttir-home no-external-icon" aria-label="Visit the CTTIR homepage">
+  <img src="images/cttir-mark.svg" class="cttir-mark" alt="CTTIR" width="64" height="64">
+</a>
+```
+
+::: {.kicker}
+RESEARCH NEWS · CTTIR SUITE
+:::
+
+# #news
+::: {.lead}
+Recent methods, papers, packages and graphics from the research community, each
+linked to the CTTIR tutorials, books and packages it relates to, together with
+news from the suite itself.
+:::
+:::
+
+{{< include _partials/_tabs.qmd >}}
+
+## Latest developments {.section-head}
+
+::: {#developments}
+:::
+
+[All developments →](developments.qmd){.more-link}
+
+## CTTIR news {.section-head}
+
+::: {#cttir}
+:::
+
+[All CTTIR news →](cttir-news.qmd){.more-link} · [Archive of all entries](archive.qmd){.more-link}

@@ -1,0 +1,49 @@
+---
+title: AI-assisted rib fracture reading closes the gap for older trauma patients
+description: In 1,012 blunt chest trauma patients, six radiologists read CT with and without a deep-learning detector. Unaided reading was weaker in patients aged 60 or more; with assistance it reached the level seen in younger patients.
+date: '2026-06-17'
+author: R. Heller
+categories:
+- Development
+- Medical imaging
+- thoraximagR
+- fracimagR
+source-url: https://doi.org/10.1371/journal.pone.0351988
+source: PLOS ONE
+related:
+- title: Summarise detection performance across boxes · fracimagR
+  url: https://cttir.github.io/tutorials/tutorials/dicom-imaging/fracimagr-detection-metrics.html
+- title: What three projections retain from the same volume · thoraximagR
+  url: https://cttir.github.io/tutorials/tutorials/dicom-imaging/thoraximagr-plot-projection.html
+- title: Quantitative Imaging in R (book)
+  url: https://cttir.github.io/quantitative-imaging-in-r/
+- title: thoraximagR (package)
+  url: https://cttir.github.io/thoraximagR/
+- title: fracimagR (package)
+  url: https://cttir.github.io/fracimagR/
+---
+
+::: {.development-source}
+**Source:** Xiong et al. (2026). *Computer-aided diagnosis system for thoracic computed tomography of rib fractures in older emergency patients: A preliminary study*. *PLOS ONE*. <https://doi.org/10.1371/journal.pone.0351988>  
+Published 2026-06-17
+:::
+
+## What is new
+
+Osteoporosis and hyperostosis may make rib fractures harder to read on CT in older patients, but earlier studies of computer-aided detection had not analysed patients by age. This study split 1,012 emergency patients with blunt chest trauma at age 60. Six radiologists from three institutions read the chest CTs with and without a deep-learning detection system, judged against an expert panel reference standard. Reading alone was less sensitive, produced more false positives and took longer in older patients. With the system's help, performance in the older group rose to the level of unaided reading in younger patients, and reading time fell.
+
+## Relation to the CTTIR suite
+
+A multi-reader comparison against an expert-panel reference, stratified by age, shows how AI rib fracture detection should be evaluated in thoracic trauma CT, including sensitivity, false positives per patient and reader agreement. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Summarise detection performance across boxes · fracimagR](https://cttir.github.io/tutorials/tutorials/dicom-imaging/fracimagr-detection-metrics.html)
+- [What three projections retain from the same volume · thoraximagR](https://cttir.github.io/tutorials/tutorials/dicom-imaging/thoraximagr-plot-projection.html)
+- [Quantitative Imaging in R (book)](https://cttir.github.io/quantitative-imaging-in-r/)
+- [thoraximagR](https://cttir.github.io/thoraximagR/) — package documentation
+- [fracimagR](https://cttir.github.io/fracimagR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

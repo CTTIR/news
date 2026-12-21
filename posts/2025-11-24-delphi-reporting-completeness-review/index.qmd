@@ -1,0 +1,42 @@
+---
+title: How completely are Delphi studies reported? A review against DELPHISTAR
+description: A systematic review of 86 Delphi studies in otolaryngology found that panel selection, anonymity, feedback between rounds and stopping rules were often unreported. Few studies reached good reporting completeness.
+date: '2025-11-24'
+author: R. Heller
+categories:
+- Development
+- Evidence & consensus
+- delphyR
+source-url: https://doi.org/10.3390/jpm15120567
+source: Journal of Personalized Medicine
+related:
+- title: Check both boundaries of a consensus rule · delphyR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/delphyr-classify-consensus.html
+- title: Follow paired rating changes between rounds · delphyR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/delphyr-compare-rounds.html
+- title: delphyR (package)
+  url: https://github.com/CTTIR/delphyR#readme
+---
+
+::: {.development-source}
+**Source:** Urbanelli et al. (2025). *Delphi Consensus in Otolaryngology: A Systematic Review of Reliability and Reporting Completeness*. *Journal of Personalized Medicine*. <https://doi.org/10.3390/jpm15120567>  
+Published 2025-11-24
+:::
+
+## What is new
+
+This PRISMA-guided systematic review assessed 86 Delphi consensus studies in otolaryngology against established methodological bias domains and the DELPHISTAR reporting checklist, and scored each for reliability and completeness. Most studies stated their purpose and consensus criteria. Panel selection, anonymity, feedback between rounds and stopping rules were often not reported. Few studies reached a good reliability score, even fewer reached good reporting completeness under DELPHISTAR, and quality varied between subspecialties. The authors call for wider use of standardised frameworks to improve transparency and reproducibility.
+
+## Relation to the CTTIR suite
+
+It documents which elements of Delphi conduct and reporting (panel, rounds, feedback, stopping criteria) go missing, the same elements that structured consensus tooling can record and report by default. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Check both boundaries of a consensus rule · delphyR](https://cttir.github.io/tutorials/tutorials/research-tools/delphyr-classify-consensus.html)
+- [Follow paired rating changes between rounds · delphyR](https://cttir.github.io/tutorials/tutorials/research-tools/delphyr-compare-rounds.html)
+- [delphyR](https://github.com/CTTIR/delphyR#readme) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

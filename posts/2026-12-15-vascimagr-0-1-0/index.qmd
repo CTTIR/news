@@ -1,0 +1,26 @@
+---
+title: 'vascimagR 0.1.0: First release: imaging of traumatic vascular injury'
+description: 'vascimagR 0.1.0 is the first release of the package for traumatic vascular injury imaging, starting with CT angiography: centrelines, cross-section profiles, stenosis and curved planar reformations.'
+date: '2026-12-15'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Medical imaging
+- vascimagR
+---
+
+::: {.release-meta}
+**Package:** [vascimagR](https://cttir.github.io/vascimagR/) · **Version:** 0.1.0 · **Source:** [NEWS.md](https://github.com/CTTIR/vascimagR/blob/a50c23296c06b592fbc0c4210ee7ff82b653d822/NEWS.md)
+:::
+
+## Highlights
+
+- vessel_centerline() finds the centreline and branches of a vessel mask in pure R.
+- vessel_profile() samples orthogonal cross-sections; stenosis_percent() offers distal, local and area-based references.
+- The shared imaging layer (DICOM, QC, masks, agreement, 3D meshes, offline viewer) matches scimagR, tbimagR and thoraximagR.
+
+## Learn more
+
+- [DICOM Imaging tutorials](https://cttir.github.io/tutorials/tutorials/dicom-imaging/index.html)
+- [vascimagR documentation](https://cttir.github.io/vascimagR/)

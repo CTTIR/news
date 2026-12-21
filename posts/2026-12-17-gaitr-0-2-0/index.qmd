@@ -1,0 +1,27 @@
+---
+title: 'gaitR 0.2.0: Offline 3D gait inspection and stricter event matching'
+description: gaitR 0.2.0 adds gait_widget() for offline 3D inspection with linked curves, matches detected and annotated events one to one, and is validated across open gait datasets.
+date: '2026-12-17'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Gait & pressure
+- gaitR
+---
+
+::: {.release-meta}
+**Package:** [gaitR](https://cttir.github.io/gaitR/) · **Version:** 0.2.0 · **Source:** [NEWS.md](https://github.com/CTTIR/gaitR/blob/7b0dbe2d31c474f58749d2fb382ab52a7442aa6d/NEWS.md)
+:::
+
+## Highlights
+
+- gait_widget() gives an offline-capable 3D view with linked curves, event navigation, camera presets and export.
+- Event comparison uses maximum-cardinality one-to-one matching before minimising timing error, so missed events and timing accuracy are reported separately.
+- Velocity-based event refinement no longer extrapolates event times outside the recording.
+
+## Learn more
+
+- [Detect gait events from kinematics](https://cttir.github.io/tutorials/tutorials/research-tools/gaitr-gait-detect-events.html)
+- [Gait Analysis in R (book)](https://cttir.github.io/gait-analysis-in-r/)
+- [gaitR documentation](https://cttir.github.io/gaitR/)

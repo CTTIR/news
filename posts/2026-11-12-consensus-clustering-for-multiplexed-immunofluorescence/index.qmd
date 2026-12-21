@@ -1,0 +1,53 @@
+---
+title: 'CONCLAVE: consensus clustering for cell phenotypes in multiplexed imaging'
+description: CONCLAVE keeps only cell labels that at least two clustering methods agree on and flags tissue regions with unreliable data. It was more reproducible than single-method clustering on simulated and real cyclic immunofluorescence data.
+date: '2026-11-12'
+author: R. Heller
+categories:
+- Development
+- Spatial biology
+- phenoscapR
+- gatekeepR
+- cellspecR
+source-url: https://doi.org/10.1016/j.crmeth.2026.101663
+source: Cell Reports Methods
+related:
+- title: Annotating clusters · phenoscapR
+  url: https://cttir.github.io/tutorials/tutorials/spatial-imaging/phenoscapr-annotateclusters.html
+- title: Threshold methods · gatekeepR
+  url: https://cttir.github.io/tutorials/tutorials/spatial-imaging/gatekeepr-gk-threshold-methods.html
+- title: Spatial Image Analysis in R (book)
+  url: https://cttir.github.io/spatial-image-analysis-in-r/
+- title: phenoscapR (package)
+  url: https://cttir.github.io/phenoscapR/
+- title: gatekeepR (package)
+  url: https://github.com/CTTIR/gatekeepR
+- title: cellspecR (package)
+  url: https://github.com/CTTIR/cellspecR
+---
+
+::: {.development-source}
+**Source:** Nazari et al. (2026). *CONCLAVE: A consensus clustering with annotation-validation extrapolation for cyclic multiplexed immunofluorescence data*. *Cell Reports Methods*. <https://doi.org/10.1016/j.crmeth.2026.101663>  
+Published 2026-11-12
+:::
+
+## What is new
+
+Cell annotation in cyclic multiplexed immunofluorescence depends on a multi-step pipeline of normalisation, sampling, dimensionality reduction and clustering, and the lack of standard benchmarks for choosing among clustering methods makes phenotyping inconsistent. The authors present CONCLAVE, a workflow that optimises the upstream steps and combines several clustering algorithms, keeping only cell labels supported by at least two independent methods. In simulations and real datasets it agreed better with expert-curated references and was more reproducible and robust than single-method clustering, with the gains most visible when mapped back into tissue space. A scoring module also flags tissue regions likely to contain unreliable data for targeted quality control.
+
+## Relation to the CTTIR suite
+
+Consensus-based labelling and region-level quality flags address the reproducibility of cell phenotyping, the step on which downstream spatial statistics in multiplexed imaging workflows depend. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Annotating clusters · phenoscapR](https://cttir.github.io/tutorials/tutorials/spatial-imaging/phenoscapr-annotateclusters.html)
+- [Threshold methods · gatekeepR](https://cttir.github.io/tutorials/tutorials/spatial-imaging/gatekeepr-gk-threshold-methods.html)
+- [Spatial Image Analysis in R (book)](https://cttir.github.io/spatial-image-analysis-in-r/)
+- [phenoscapR](https://cttir.github.io/phenoscapR/) — package documentation
+- [gatekeepR](https://github.com/CTTIR/gatekeepR) — package documentation
+- [cellspecR](https://github.com/CTTIR/cellspecR) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

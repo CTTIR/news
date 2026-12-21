@@ -1,0 +1,27 @@
+---
+title: 'hyperloom 0.4.0: Preflight checks for the nine-package spectral suite'
+description: hyperloom 0.4.0 attaches all nine spectral imaging packages with one library call and adds hyperloom_preflight() to check exactly the interfaces an analysis needs.
+date: '2026-12-17'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Spectral imaging
+- hyperloom
+---
+
+::: {.release-meta}
+**Package:** [hyperloom](https://cttir.github.io/hyperloom/) · **Version:** 0.4.0 · **Source:** [NEWS.md](https://github.com/CTTIR/hyperloom/blob/fe3140c4f46b4c1961bd9bd19e42e135eb660ac4/NEWS.md)
+:::
+
+## Highlights
+
+- library(hyperloom) attaches the nine suite members; the complete suite now requires R 4.5 or later.
+- hyperloom_preflight() checks the interfaces needed for an analysis; with extended = TRUE it also checks the new evidence, temporal and transfer interfaces.
+- Versions, conflicts and interfaces can be inspected without opening an instrument.
+
+## Learn more
+
+- [Spectral Imaging tutorials](https://cttir.github.io/tutorials/tutorials/spectral-imaging/index.html)
+- [Hyperspectral Imaging in R (book)](https://cttir.github.io/hyperspectral-imaging-in-r/)
+- [hyperloom documentation](https://cttir.github.io/hyperloom/)

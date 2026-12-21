@@ -1,0 +1,45 @@
+---
+title: A methodological review of text mining for science mapping
+description: The review compares geometric embeddings, topic models, network methods and neural embeddings for mapping science from text, and discusses validation, reproducibility, language bias and the growing role of large language models.
+date: '2026-04-28'
+author: R. Heller
+categories:
+- Development
+- Evidence & consensus
+- scimapR
+source-url: https://doi.org/10.1002/wics.70066
+source: WIREs Computational Statistics
+related:
+- title: Read a densely connected term network · scimapR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/scimapr-sm-network-coword.html
+- title: Diagnosing a thematic map · scimapR
+  url: https://cttir.github.io/tutorials/tutorials/research-tools/scimapr-sm-plot-thematic-map.html
+- title: Scientometrics in R (book)
+  url: https://cttir.github.io/scientometrics-in-r/
+- title: scimapR (package)
+  url: https://cttir.github.io/scimapR/
+---
+
+::: {.development-source}
+**Source:** Misuraca (2026). *Text Mining in Bibliometrics and Science Mapping: A Methodological Review*. *WIREs Computational Statistics*. <https://doi.org/10.1002/wics.70066>  
+Published 2026-04-28
+:::
+
+## What is new
+
+This review surveys methods for text-based science mapping: geometric embeddings, probabilistic topic models, network techniques and neural embeddings. It examines how each works with different text representations and weighs their interpretability, stability and statistical assumptions. Data quality, model validation, reproducibility and the growing influence of large language models are discussed as key issues. Remaining challenges include language bias, unstable topics, limited access to full texts and opaque models.
+
+## Relation to the CTTIR suite
+
+It provides a methodological map of the text-mining choices behind topic and term maps, which helps when deciding how science-mapping tools should model, validate and report bibliometric structure. The suite does not reproduce this work; the links below lead to the closest tutorials, books and packages.
+
+## Explore in the suite
+
+- [Read a densely connected term network · scimapR](https://cttir.github.io/tutorials/tutorials/research-tools/scimapr-sm-network-coword.html)
+- [Diagnosing a thematic map · scimapR](https://cttir.github.io/tutorials/tutorials/research-tools/scimapr-sm-plot-thematic-map.html)
+- [Scientometrics in R (book)](https://cttir.github.io/scientometrics-in-r/)
+- [scimapR](https://cttir.github.io/scimapR/) — package documentation
+
+::: {.post-note}
+Summary written from the published abstract. Check the original article before citing its results.
+:::

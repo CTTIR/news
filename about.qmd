@@ -1,0 +1,47 @@
+---
+title: "About #news"
+description: "What #news covers, where the entries come from and how they are checked."
+---
+
+**#news** follows recent developments in the fields the CTTIR research software suite
+works in and connects each one to the suite: the [#tutorials](https://cttir.github.io/tutorials/),
+the CTTIR books and the R packages listed on the [CTTIR website](https://cttir.github.io/website/software/).
+
+## What you will find
+
+- **Developments**: new methods, peer-reviewed papers, preprints, R packages and data
+  graphics from the wider research community. Each entry says what is new, how it relates
+  to the suite and which tutorials, book chapters and packages to read next.
+- **CTTIR news**: releases of suite packages, new books and courses, and events.
+- **Notes**: longer entries on methods, design decisions and lessons learned.
+
+Entries are grouped into eight topics, from spatial biology and spectral imaging to
+evidence synthesis and research infrastructure. The tabs at the top of each list and
+the *Topics* menu lead to them.
+
+## Where entries come from
+
+A scheduled screening reads a curated collection of research and community feeds once
+on working days and matches new items against the published tutorials and books. Its
+suggestions are reviewed by hand before they appear here; nothing is published
+automatically. Release entries are written from the NEWS file of the package concerned.
+
+Summaries are written in our own words from the published abstract or announcement.
+Preprints are marked as not peer-reviewed. Please read the original source before citing
+any result.
+
+## Dates
+
+A development carries the date its source was published. A release carries the date the
+version reached the main branch of its repository.
+
+## Feed and reuse
+
+All entries are available as an [RSS feed](archive.xml) and as
+[news.json](news.json), which the CTTIR website uses for its News page.
+Text is licensed under CC BY 4.0 and code under the MIT licence.
+
+## Corrections
+
+Please report errors as an [issue](https://github.com/CTTIR/news/issues) or by e-mail to
+[cttir.dev@outlook.com](mailto:cttir.dev@outlook.com).

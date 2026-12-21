@@ -1,0 +1,26 @@
+---
+title: 'sonographR 0.1.0: First release: ultrasound in trauma'
+description: 'sonographR 0.1.0 is the first release of the ultrasound package: eFAST acquisition registries, calibrated DICOM import, Doppler and time-intensity measures and agreement analysis.'
+date: '2026-12-11'
+author: R. Heller
+categories:
+- CTTIR news
+- Release
+- Medical imaging
+- sonographR
+---
+
+::: {.release-meta}
+**Package:** [sonographR](https://cttir.github.io/sonographR/) · **Version:** 0.1.0 · **Source:** [NEWS.md](https://github.com/CTTIR/sonographR/blob/3322d9fa7e6765a2265339de2d492b1f63eaf145/NEWS.md)
+:::
+
+## Highlights
+
+- Typed acquisition registries with explicit eFAST window completeness.
+- Ultrasound DICOM import with region-specific calibration and source timing; ROI geometry, Doppler signal fractions, velocity indices and time-intensity curves.
+- Repeated-acquisition summaries, agreement and subject-grouped validation, with synthetic examples and checksum-pinned external data.
+
+## Learn more
+
+- [DICOM Imaging tutorials](https://cttir.github.io/tutorials/tutorials/dicom-imaging/index.html)
+- [sonographR documentation](https://cttir.github.io/sonographR/)

@@ -1,0 +1,27 @@
+---
+title: "Archive"
+description: "Every entry of #news, newest first, searchable and sortable."
+toc: false
+page-layout: full
+listing:
+  id: posts
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: table
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  page-size: 50
+  date-format: "YYYY-MM-DD"
+  fields: [date, title, categories]
+  field-display-names:
+    date: "Date"
+    title: "Entry"
+    categories: "Tags"
+  feed: true
+---
+
+{{< include _partials/_tabs.qmd >}}
+
+::: {#posts}
+:::
