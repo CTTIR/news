@@ -7,15 +7,13 @@ and military content is never published here, whatever its source.
 import re
 
 # Matched case-insensitively against the full source text of every post and
-# page. Tool names that merely contain such a word are not
-# matched: the patterns
-# require whole words or phrases with a military or security meaning.
+# page. "blast" is blocked in every form, including tool names.
 BLOCKED = re.compile(
     r"(?i)\b(?:"
     r"milit\w*|bundeswehr\w*|bwk|armed forces|army|navy|air force|soldier\w*|"
     r"veteran\w*|combat\w*|battle\w*|warfare|war[- ]?time|wartime|weapon\w*|"
     r"munition\w*|ammunition|ballistic\w*|gunshot\w*|firearm\w*|explosive\w*|"
-    r"blast (?:injur\w*|wave\w*|exposure)|improvised explosive|ied|"
+    r"blast\w*|improvised explosive|ied|"
     r"defen[cs]e (?:ministry|forces|research|medicine)|ministry of defen[cs]e|bmvg|"
     r"nato|tactical combat|tccc|casualty care|mass casualt\w*|field hospital|"
     r"classified (?:information|material|documents?|data)|verschlusssache|vs-nfd|nur f[üu]r den dienstgebrauch|"

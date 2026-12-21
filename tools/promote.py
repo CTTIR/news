@@ -18,10 +18,25 @@ import argparse
 import re
 import sys
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def safe_url(value: str) -> str | None:
+    """Accept only plain https URLs with a host and no markup characters."""
+    if re.search(r"[\s<>\"'`\\]", value):
+        return None
+    parts = urlsplit(value)
+    return value if parts.scheme == "https" and parts.netloc else None
+
+
+def plain(value: str) -> str:
+    """Neutralise Markdown, HTML and shortcode syntax in draft text."""
+    value = re.sub(r"[<>{}`\\]", "", value)
+    return re.sub(r"([\[\]*_#|!$~^])", r"\\\1", value)
 
 
 def section(text: str, heading: str) -> str:
@@ -38,7 +53,12 @@ def main() -> int:
 
     text = args.draft.read_text(encoding="utf-8")
     fm = yaml.safe_load(text[4:].split("\n---", 1)[0])
-    links = dict(re.findall(r"^- \[([^\]]+)\]\((https://[^)]+)\)", text, re.M))
+    links = {}
+    for title, url in re.findall(r"^- \[([^\]]+)\]\((https://[^)]+)\)", text, re.M):
+        if not safe_url(url):
+            print(f"rejected link: {url!r}", file=sys.stderr)
+            return 1
+        links[plain(title)] = url
     dev = links.get("New development")
     related = {k: v for k, v in links.items() if k != "New development"}
     if not dev or not related:
@@ -52,9 +72,9 @@ def main() -> int:
     if out.exists():
         print(f"{out} exists", file=sys.stderr)
         return 1
-    adds = section(text, "What the new work adds")
+    adds = plain(section(text, "What the new work adds"))
     post = {
-        "title": fm["title"],
+        "title": plain(str(fm["title"])),
         "description": adds[:300],
         "date": date,
         "author": "R. Heller",
@@ -66,7 +86,7 @@ def main() -> int:
     body = [
         f"::: {{.development-source}}\n**Source:** <{dev}>\n:::\n",
         "## What is new\n\n" + adds + "\n",
-        "## Relation to the CTTIR suite\n\n" + section(text, "Learning question") + "\n",
+        "## Relation to the CTTIR suite\n\n" + plain(section(text, "Learning question")) + "\n",
         "## Explore in the suite\n",
         *[f"- [{k}]({v})" for k, v in related.items()],
         *[f"- [{p}]({pkg_url[p]}) — package documentation" for p in args.package],
