@@ -102,6 +102,7 @@ format:
     link-external-newwindow: true
     include-in-header:
       - _partials/colour-mode.html
+      - _partials/greyscale-mode.html
       - text: |
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
