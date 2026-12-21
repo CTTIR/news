@@ -1,0 +1,6 @@
+# Read by github-workspace (ghw). Fields: see rules.yml in r-heller/github-workspace.
+schema: 1
+kind: generic
+title: "#news — CTTIR research news"
+status: active
+description: News, releases, publications and events around the CTTIR research software suite
