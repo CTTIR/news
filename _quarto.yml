@@ -22,7 +22,7 @@ execute:
 
 website:
   title: "#news"
-  favicon: images/cttir-mark.svg
+  favicon: images/favicon.svg
   description: "Latest developments around the CTTIR research software suite, linked to its tutorials, books and packages"
   site-url: "https://cttir.github.io/news/"
   search: true
